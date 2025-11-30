@@ -1,0 +1,11 @@
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\bin\Debug\net8.0\RainbowSix.WebClient.deps.json
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\bin\Debug\net8.0\RainbowSix.WebClient.dll
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\bin\Debug\net8.0\RainbowSix.WebClient.pdb
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\RainbowSix.WebClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\RainbowSix.WebClient.AssemblyInfoInputs.cache
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\RainbowSix.WebClient.AssemblyInfo.cs
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\RainbowSix.WebClient.csproj.CoreCompileInputs.cache
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\RainbowSix.WebClient.dll
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\refint\RainbowSix.WebClient.dll
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\RainbowSix.WebClient.pdb
+C:\Users\tholu\source\repos\RainbowSix\RainbowSix.WebClient\obj\Debug\net8.0\ref\RainbowSix.WebClient.dll
